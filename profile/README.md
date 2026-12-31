@@ -11,7 +11,7 @@
 
 ## 让个人和企业真正拥有自己的 AI
 
-**鸣鸢 ChimeKite 是一套面向个人与企业的自有 AI 基座与桌面工作台。** 它由两部分共同演进：底层提供可自主部署、跨模型解耦的多模态基座内核（`v1.0.0`），上层提供开箱即用的桌面工作台与独立场景应用（`v0.2.7`）。
+**鸣鸢 ChimeKite 是一套面向个人与企业的自有 AI 内核与桌面端产品。** 底层是可自主部署、跨模型解耦的**鸣鸢内核（ChimeKite Core `v1.0.2`）**，上层是开箱即用的**鸣鸢桌面端（ChimeKite Desktop `v1.0-beta.7` · Core `1.0.2`）**与独立场景应用。
 
 模型每季度换代，云端服务也会下线。一个人反复修正过的记忆、一支团队多年沉淀的业务标准，不该被锁死在任何一家模型厂商的黑盒里。
 
@@ -63,14 +63,14 @@
 
 ### 客户端下载与版本状态
 
-鸣鸢采用**产品体验（桌面端）**与**基座能力（内核）**双轨持续迭代。桌面客户端目前处于持续迭代内测阶段，正式公开版发布后将同步上线 GitHub Releases 与官网客户端入口：
+鸣鸢采用**鸣鸢桌面端（ChimeKite Desktop）**与**鸣鸢内核（ChimeKite Core）**双轨演进，主版本号统一对齐 `v1.0`。桌面端目前处于持续迭代内测阶段，正式公开版发布后将同步上线 GitHub Releases 与官网客户端入口：
 
-| 发行版本 | 适用平台与形态 | 当前版本 | 获取与说明 |
+| 产品线 | 适用平台与形态 | 当前版本 | 获取与说明 |
 | --- | --- | --- | --- |
-| **macOS 桌面端** | Apple Silicon / Intel | `v0.2.7` 内测 | 本机优先运行，可随时挂载远程算力节点 · [官网客户端入口](https://www.chimekite.com/) |
-| **Windows 桌面端** | Windows 10 / 11（本地 GPU） | `v0.2.7` 内测 | 完整工作台能力与本地显卡加速 · [官网客户端入口](https://www.chimekite.com/) |
-| **Linux 桌面专机** | Ubuntu / 离线专机包 | `v0.2.7` 内测 | 原生离线安装包、长任务取消联动与物理主机交接卷 · [查看变更](https://www.chimekite.com/changelog.html) |
-| **多模态基座内核** | 自部署 / 混合 / 托管网关 | `v1.0.0` | 单机覆盖八类多模态操作与印信权限核验 · [部署与开发文档](https://www.chimekite.com/developers.html#install) |
+| **鸣鸢桌面端 · macOS** | Apple Silicon / Intel | `v1.0-beta.7` · Core `1.0.2` | 本机优先运行，可随时挂载远程算力节点 · [官网客户端入口](https://www.chimekite.com/) |
+| **鸣鸢桌面端 · Windows** | Windows 10 / 11（本地 GPU） | `v1.0-beta.7` · Core `1.0.2` | 完整工作台能力与本地显卡加速 · [官网客户端入口](https://www.chimekite.com/) |
+| **鸣鸢桌面端 · Linux 专机** | Ubuntu / 离线专机包 | `v1.0-beta.7` · Core `1.0.2` | 原生离线安装包、长任务一键取消与离线迁移恢复 · [查看变更](https://www.chimekite.com/changelog.html) |
+| **鸣鸢内核（ChimeKite Core）** | 自部署 / 混合 / 托管网关 | `v1.0.2` | 本地八类多模态能力、分段授权校验与断点续跑 · [部署与开发文档](https://www.chimekite.com/developers.html#install) |
 
 - **申请体验与企业交付**：如需获取最新内测安装包、Linux 专机离线包或安排内网部署验证，请发邮件至 [support@chimekite.com](mailto:support@chimekite.com)（注明操作系统与使用场景）。
 - **版本更新追踪**：查看 **[双轨更新日志](https://www.chimekite.com/changelog.html)**，了解桌面端体验与基座内核的每一期真实改动。
