@@ -31,12 +31,13 @@
 
 ## 在鸣鸢里，可以做什么
 
-| 直接使用 | 已有能力与规划 |
-| --- | --- |
-| [处理与生成](https://www.chimekite.com/solutions.html#scenarios) | 本机可演练[转写精校](https://www.chimekite.com/solutions.html#transcription)，真实录音需配置识别模型并取得许可。可用获准音色[逐段配音](https://www.chimekite.com/solutions.html#production)，指定专机可[合成 MP4](https://www.chimekite.com/solutions.html#program)。 |
-| [知识与记忆](https://www.chimekite.com/solutions.html#knowledge) | 已有来源修订与片段定位。把一次更正带进日后的问答，并随时回到原文和原声，仍在规划中。 |
-| [数字分身](https://www.chimekite.com/solutions.html#voices) | 工作台可以为片段选用音色。个人与家庭的长期档案、按篇许可、独立核验仍在规划中。 |
-| [模型选择与定制](https://www.chimekite.com/solutions.html#custom) | 指定环境支持训练与候选对照。团队更换模型时继续使用自己的考题、错例和改判理由，仍在规划中。 |
+**[处理与生成](https://www.chimekite.com/solutions.html#scenarios)**　本机可演练[转写精校](https://www.chimekite.com/solutions.html#transcription)，真实录音需配置识别模型并取得许可。可用获准音色[逐段配音](https://www.chimekite.com/solutions.html#production)，指定专机可[合成 MP4](https://www.chimekite.com/solutions.html#program)。
+
+**[知识与记忆](https://www.chimekite.com/solutions.html#knowledge)**　已有来源修订与片段定位。把一次更正带进日后的问答，并随时回到原文和原声，仍在规划中。
+
+**[数字分身](https://www.chimekite.com/solutions.html#voices)**　工作台可以为片段选用音色。个人与家庭的长期档案、按篇许可、独立核验仍在规划中。
+
+**[模型选择与定制](https://www.chimekite.com/solutions.html#custom)**　指定环境支持训练与候选对照。团队更换模型时继续使用自己的考题、错例和改判理由，仍在规划中。
 
 ## 这一句，是他亲口说的吗？
 
