@@ -23,16 +23,16 @@
 
 ## 场景规划
 
-| 场景 | 进展 | 可以做什么 |
-| --- | --- | --- |
-| [智能转写与出版精校](https://www.chimekite.com/solutions.html#transcription) | 本机可用 | 回听原声，校对专名，导出正文和字幕。 |
-| [有声内容制作](https://www.chimekite.com/solutions.html#production) | 分段配音可用 | 按角色逐段配音，试听并合成音频。 |
-| [企业知识库与问答](https://www.chimekite.com/solutions.html#knowledge) | 规划中 | 检索手册、图表和录音，回答附原始出处。 |
-| [课程与培训](https://www.chimekite.com/solutions.html#learning) | 规划中 | 从审定的讲义制作分级课程和讲解音频。 |
-| [品牌与商品内容](https://www.chimekite.com/solutions.html#brand) | 规划中 | 从一套商品资料制作多渠道文案、主图与短片。 |
-| [企业模型定制](https://www.chimekite.com/solutions.html#custom) | 规划中 | 用审定的工单训练分类模型，核对错分和漏判。 |
-| [影视译制与视频生产](https://www.chimekite.com/solutions.html#video) | 规划中 | 多语言本地化、数字人口播与批量视频。 |
-| [专属声音与角色管理](https://www.chimekite.com/solutions.html#voices) | 规划中 | 跨项目选用音色、形象与动作，核对版本和授权。 |
+| 场景与进展 | 应用示例 |
+| --- | --- |
+| [智能转写与出版精校](https://www.chimekite.com/solutions.html#transcription)<br>本机可用 | 回听原声，校对专名，导出正文和字幕。 |
+| [有声内容制作](https://www.chimekite.com/solutions.html#production)<br>分段配音可用 | 按角色逐段配音，试听并合成音频。 |
+| [企业知识库与问答](https://www.chimekite.com/solutions.html#knowledge)<br>规划中 | 检索手册、图表和录音，回答附原始出处。 |
+| [课程与培训](https://www.chimekite.com/solutions.html#learning)<br>规划中 | 从审定的讲义制作分级课程和讲解音频。 |
+| [品牌与商品内容](https://www.chimekite.com/solutions.html#brand)<br>规划中 | 从一套商品资料制作多渠道文案、主图与短片。 |
+| [企业模型定制](https://www.chimekite.com/solutions.html#custom)<br>规划中 | 用审定的工单训练分类模型，核对错分和漏判。 |
+| [影视译制与视频生产](https://www.chimekite.com/solutions.html#video)<br>规划中 | 多语言本地化、数字人口播与批量视频。 |
+| [专属声音与角色管理](https://www.chimekite.com/solutions.html#voices)<br>规划中 | 跨项目选用音色、形象与动作，核对版本和授权。 |
 
 ## 开发者接入
 
