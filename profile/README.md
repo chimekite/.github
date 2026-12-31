@@ -100,7 +100,7 @@
 
 > **一个人不该因为 AI 越来越懂自己，就越来越难以离开它。**
 
-鸣鸢取自南通板鹞——风在变，线始终握在你手里。无论你使用鸣鸢桌面工作台，还是通过开放接口连接第三方应用，我们的 [**六项承诺**](https://www.chimekite.com/about.html#principles) 同样生效：记住的随时能改、授权的只做这一件事、声音形象由本人做主、基础导出与水印核验不设付费门槛。
+鸣鸢取自南通板鹞——风在变，线始终握在你手里。无论你使用鸣鸢桌面端，还是通过开放接口连接鸣鸢内核，我们的 [**设计准则**](https://www.chimekite.com/about.html#principles) 同样适用：归己所有随时可携、白盒透明随时可改、恰如其分安心协作、屏蔽门槛自由选型。
 
 衡量一套系统是否真正把数据归还给你，就看你决定离开时有多轻松——你的文稿、修订记录、验证样本与授权凭证都可以随时带走，换个工具依然可读可用。
 
@@ -108,6 +108,6 @@
   <a href="https://www.chimekite.com/">鸣鸢官网</a>　·　
   <a href="https://www.chimekite.com/developers.html">开发文档</a>　·　
   <a href="https://www.chimekite.com/changelog.html">更新日志</a>　·　
-  <a href="https://www.chimekite.com/about.html#rights">离开的自由</a>　·　
+  <a href="https://www.chimekite.com/about.html#contact">联系我们</a>　·　
   <a href="mailto:support@chimekite.com">support@chimekite.com</a>
 </p>
