@@ -47,3 +47,5 @@
 [模型、算力和存储可以分别选择。](https://www.chimekite.com/product.html#library) 训练时可以临时租用 GPU，只将获准使用的样本送去计算。释放 GPU 后，数据和模型仍保存在自己的存储里。
 
 <a href="https://www.chimekite.com/deployment.html"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/deployments-small.png"><img src="https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/deployments.png" width="100%" alt="自部署让企业资料留在内网。混合部署可按需租用 GPU 并将训练成果存回自有存储。云端托管适合随访问量扩容的在线服务。"></picture></a>
+
+联系邮箱　[support@chimekite.com](mailto:support@chimekite.com)
