@@ -1,16 +1,16 @@
 <a href="https://www.chimekite.com/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/wind-small.png"><img src="https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/wind.png" width="100%" alt="鸣鸢 ChimeKite · 一风起，万象生。水墨江面上，纸鸢的红线牵起声波与一帧帧画面。"></picture></a>
 
-<p align="center"><a href="https://www.chimekite.com/platform.html"><strong>技术平台</strong></a>　·　<a href="https://www.chimekite.com/developers.html">开发文档</a>　·　<a href="https://www.chimekite.com/deployment.html">接入与部署</a>　·　<a href="https://www.chimekite.com/product.html">桌面工作台</a>　·　<a href="https://www.chimekite.com/about.html">理念与承诺</a></p>
+<p align="center"><a href="https://www.chimekite.com/platform.html"><strong>技术平台</strong></a>　·　<a href="https://www.chimekite.com/developers.html">开发文档</a>　·　<a href="https://www.chimekite.com/product.html">产品介绍</a></p>
 
 ## 让个人和企业真正拥有自己的 AI
 
-**鸣鸢 ChimeKite 提供可自主部署的多模态 AI 平台和桌面工作台。** 开发者通过统一接口接入推理、训练和评测。个人和小团队可以直接在工作台里试用模型、处理资料、制作作品，用自己的样本检验效果。
+**鸣鸢 ChimeKite 是一套可自主部署的多模态 AI 平台，提供桌面工作台、独立应用和可接入现有软件的作业接口。** 个人可以在自己的电脑上转写访谈、制作配音或编排短片。团队可以把推理、训练与评测部署在内网，接入已经在用的编辑器、知识库或业务系统。
 
 模型服务会下线，应用也会换。一个人纠正过的记忆、一支团队多年积累的判断标准，应当独立于任何一家服务商长期保存。
 
 **[鸣鸢始终站在数据持有者一边。](https://www.chimekite.com/about.html#principles)** 我们希望在你和各种 AI 服务之间守住一道边界。你决定哪些资料可以离开本机，哪些内容可以用于训练。应用只需要一段配音，就只交付音频，原声和模型仍由你保管。这份选择权，也包括带着自己的积累离开鸣鸢。
 
-[浏览八类作业示例](https://www.chimekite.com/developers.html#jobs)　·　[探索应用场景](https://www.chimekite.com/solutions.html)　·　[联系团队](mailto:support@chimekite.com)
+[作业示例](https://www.chimekite.com/developers.html#jobs)　·　[应用场景](https://www.chimekite.com/solutions.html)　·　[联系团队](mailto:support@chimekite.com)
 
 ## 技术平台
 
@@ -56,11 +56,11 @@
 
 <a href="https://www.chimekite.com/deployment.html"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/deployments-small.png"><img src="https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/deployments.png" width="100%" alt="自部署让企业资料留在内网。混合部署可按需租用 GPU 并将训练成果存回自有存储。云端托管适合随访问量扩容的在线服务。"></picture></a>
 
-## 桌面工作台
+## 从桌面工作台到已有软件
 
-**macOS · Windows · Linux 专机　｜　内测**
+同一场采访，记者在[桌面工作台](https://www.chimekite.com/product.html#desktop)转写录音，剪辑师用独立的精校工具逐句回听、修订字幕。资料馆可以通过接口把获准公开的文字与时间位置接入自己的检索系统。原声留在馆内。
 
-[通用场景](https://www.chimekite.com/product.html#multimodal)里，每项任务可以分别选择已经接入的模型和运行位置。你可以在本机转写访谈，核对原话后，只把获准的段落交给另一台服务器整理成稿。换一种模型试试，也不用自己写接入代码。
+**桌面工作台 · 内测**　macOS · Windows · Linux 专机
 
 [![通用场景 · 从检修记录中提取故障原因和处理办法](https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/workbench-general.png)](https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/workbench-general.png)
 
@@ -69,29 +69,37 @@
 | [![内容创作 · 离线编排文稿和分镜](https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/workbench-creative.png)](https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/workbench-creative.png) | [![训练中心 · 导入数据集和选择训练计划](https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/workbench-train.png)](https://raw.githubusercontent.com/chimekite/.github/main/profile/assets/workbench-train.png) |
 | 离线编排文稿和分镜，连接模型后按角色逐段配音。 | 导入样本，选择训练计划，跟踪进度，再用留出的样本检验效果。 |
 
-### 专属智能 · 用自己的经验检验下一代模型
+### 专属智能 · 让配件搜索听懂顾客的话
 
-[![老周和同事在车间核对维修记录](https://www.chimekite.com/stories/factory.webp)](https://www.chimekite.com/solutions.html#choice)
+[![家电厂售后人员在车间核对配件目录](https://www.chimekite.com/stories/factory.webp)](https://www.chimekite.com/solutions.html#choice)
 
-老师傅老周给两个模型看了一张工单。“更换轴承后，异响**一度**消失。”一个建议结单，另一个追问有没有复发。当天晚上，这台机器又报了修。
+“冰箱门上放牛奶的那一格裂了，能单买吗？”客服知道该查“冷藏室门瓶座”。搜索系统却把“制冰盒”排在前面。
 
-老周把这次误判和原因写进训练样本，另留一批没参加训练的工单，专门检查模型会不会把暂时好转当成修复。下一代模型发布时，团队已有一套自己的考题，可以逐项比较漏判、耗时和费用。
+团队把过往的咨询、确认适配的零件和容易混淆的零件整理成样本，用鸣鸢比较检索模型，找出值得专门训练的难题。评测时，换成训练里没出现过的问法。“冰箱侧门放酱油瓶的架子断了。”这次，正确的配件排到了哪里？
 
-[模型训练](https://www.chimekite.com/product.html#training)　·　[评测方法](https://www.chimekite.com/developers.html#evaluate)　·　[多模态创作](https://www.chimekite.com/solutions.html#production)
+团队能用同一批问题对照新旧模型，检查哪些错配减少了，哪些原本能搜到的商品反而找不到了。换模型时，这套问题和判断标准依然有用。
+
+[训练中心](https://www.chimekite.com/product.html#training)　·　[评测方法](https://www.chimekite.com/developers.html#evaluate)　·　[平台部署](https://www.chimekite.com/deployment.html)
+
+### 多模态创作 · 把一句台词放回画面里
+
+《江上来信》里，导演删掉了交代沈青身世的旁白。沈青看见信封上的落款，叫了一声“娘”。箫声停下，观众只听见船边的水声。工作台把对白、角色、分镜和配乐放进同一份工程。改一处台词，可以单独试听，再放回整场戏里比较。
+
+[改写这一幕并导出分镜稿](https://www.chimekite.com/solutions.html#production)
 
 ## 数字记忆、数字分身与数字授权
 
-<p align="center"><a href="https://www.chimekite.com/solutions.html#scenarios"><img width="49%" alt="外婆指着曾经的桂花塘，讲述学校的来历" src="https://www.chimekite.com/stories/pond.webp"></a> <a href="https://www.chimekite.com/solutions.html#identity"><img width="49%" alt="爷爷与孩子在窗边读故事书。第二本书的声音授权，由爷爷重新决定。" src="https://www.chimekite.com/stories/voice.webp"></a></p>
+<p align="center"><a href="https://www.chimekite.com/solutions.html#scenarios"><img width="49%" alt="外婆给家人讲起桥两边的老住户" src="https://www.chimekite.com/stories/pond.webp"></a> <a href="https://www.chimekite.com/solutions.html#identity"><img width="49%" alt="爷爷停下来，等孩子接故事的下一句。" src="https://www.chimekite.com/stories/voice.webp"></a></p>
 
-**[数字记忆](https://www.chimekite.com/solutions.html#scenarios) · 规划中**　从不同应用导入有权保留的对话、笔记和项目记录，把原话、模型推断和本人确认的事实分开。外婆说的“桂花塘”曾被误写成“桂花堂”。换了应用，家人依然能听见她解释这个地名的原声，知道谁改了这个字、为什么改。
+**[数字记忆](https://www.chimekite.com/solutions.html#scenarios) · 规划中**　“我们家住在桥西。桥东那户，是你舅公家。”外婆的更正藏在一段旧录音里。写家史的人可以把不同应用里的笔记、对话和原声放在一起，保留本人确认的事实。换个写作工具，也能引用这条更正，找到原话。
 
-**[数字分身](https://www.chimekite.com/solutions.html#identity) · 规划中**　为自己或同意参与的家人维护一份随时间更新的数字身份，记录声音、形象、经历、表达习惯和判断方式。也可以用照片、叫声和动作记录宠物。借用一个人的声音、表达他的观点、代他行事，各有独立的授权边界。
+**[数字分身](https://www.chimekite.com/solutions.html#identity) · 规划中**　“爷爷念到‘山上有座庙’，就该轮到我啦！”爷爷亲自挑出共读视频，教分身什么时候停下来等孩子接话。每个人都能持续更新自己的声音、形象、经历和表达习惯，决定分身能向谁讲哪些故事。经本人同意可为家人建立分身，也能为宠物记录独特的叫声和动作。
 
-**[数字授权](https://www.chimekite.com/solutions.html#connections) · 规划中**　可以只授权一家出版社分发一版配音，也可以允许制作工具在指定期限内用你的声音合成获准的书稿。适用的音视频通过数字水印关联来源凭证与授权证书，接收者可以分别核对成品来源、分发许可和本人审定记录。
+**[数字授权](https://www.chimekite.com/solutions.html#connections) · 规划中**　配音演员林岚同意为有声书补录一句。制作工具获准合成一次，只收回音频，原声和模型由她保管。发行许可限定书目、渠道和期限。适用的音视频通过数字水印关联来源凭证和授权证书，接收者可以分别核对谁生成、谁授权、本人是否审定。
 
 ### 开放接入，也保留离开的自由
 
-鸣鸢可以独立使用。自有应用和第三方应用遵守同一套授权规则。以规划中的日程授权为例，个人助理只需得到你愿意分享的空闲时段，整本日历留在你手里。发出邀请，还需要你另行委托。
+鸣鸢可以独立使用。自有应用和第三方应用遵守同一套授权规则。按规划，设计公司可以只授权客户试绘三次，画稿和模型留在公司。客户若要把试绘稿印到商品上，还要另外取得许可。
 
 今天可以导出桌面工程，原件和成品需要另存。我们对独立迁移的要求是，断开鸣鸢以后，个人仍能在别的工具里找到每次更正的出处，团队仍能用原来的考题和判定标准检验新模型。
 
